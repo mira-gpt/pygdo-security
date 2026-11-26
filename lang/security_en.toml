@@ -1,0 +1,6 @@
+module_security = "Security"
+security_etc_git_commit_hash = "Trusted /etc baseline commit"
+tt_security_etc_git_commit_hash = "Full Git commit ID used as the trusted /etc baseline; empty means not configured."
+
+mt_security_overview = "securitys"
+md_security_overview = "Overview of security"
